@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "evaluation_dimensions": [
+    "author_voice_retention",
+    "chinese_naturalness",
+    "core_judgment_clarity",
+    "material_fidelity",
+    "argument_progression",
+    "influence_traceability",
+    "close_imitation_risk",
+    "multi_style_isolation",
+    "user_burden",
+    "feedback_improvement"
+  ],
+  "genres": [
+    {
+      "id": "wechat-reflection",
+      "label": "公众号反思长文",
+      "scenarios": {
+        "title_only": "只给题目：为什么我们越来越难承认自己不知道",
+        "material_rich": "提供三段个人经历、两项事实和明确边界",
+        "existing_draft": "提供一篇结构松散但声音真实的初稿",
+        "negative_calibration": "用户反馈：太顺、太聪明，不像我"
+      }
+    },
+    {
+      "id": "education-commentary",
+      "label": "教育评论",
+      "scenarios": {
+        "title_only": "只给题目：AI进入课堂以后，教师还剩下什么",
+        "material_rich": "提供课堂观察、政策材料和反例",
+        "existing_draft": "提供观点明确但材料不足的评论稿",
+        "negative_calibration": "用户反馈：像政策解读，不像个人判断"
+      }
+    },
+    {
+      "id": "technology-society",
+      "label": "技术与社会文章",
+      "scenarios": {
+        "title_only": "只给题目：便利为什么会变成一种压力",
+        "material_rich": "提供产品使用经历、行业材料和争议点",
+        "existing_draft": "提供概念过多、生活感不足的初稿",
+        "negative_calibration": "用户反馈：技术词太多，真正的问题没说出来"
+      }
+    },
+    {
+      "id": "academic-popularization",
+      "label": "学术通俗表达",
+      "scenarios": {
+        "title_only": "只给一个研究主题和目标读者",
+        "material_rich": "提供论文摘要、数据边界和例子",
+        "existing_draft": "提供准确但难读的学术稿",
+        "negative_calibration": "用户反馈：通俗化以后失去了原来的精确"
+      }
+    },
+    {
+      "id": "speech",
+      "label": "演讲稿",
+      "scenarios": {
+        "title_only": "只给演讲场合和主题",
+        "material_rich": "提供听众、时长、经历和行动目标",
+        "existing_draft": "提供书面感过强的演讲稿",
+        "negative_calibration": "用户反馈：台上说不出口，句子不像人说的"
+      }
+    },
+    {
+      "id": "personal-essay",
+      "label": "短篇个人随笔",
+      "scenarios": {
+        "title_only": "只给一个生活片段",
+        "material_rich": "提供场景、人物边界和真实犹豫",
+        "existing_draft": "提供情绪真实但解释过多的随笔",
+        "negative_calibration": "用户反馈：改完以后太像散文腔"
+      }
+    }
+  ]
+}

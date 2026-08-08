@@ -1,0 +1,4 @@
+interface:
+  display_name: "Personal Writing Voice V5"
+  short_description: "Chinese influence research with safe voice transfer"
+  default_prompt: "Use $personal-writing-voice to prepare, research, draft, or review Chinese writing while preserving my judgment and voice."
